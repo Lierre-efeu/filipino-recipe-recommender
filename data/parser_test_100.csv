@@ -1,0 +1,101 @@
+phrase_id,category,input_phrase,expected_ingredients
+P001,English,"I have chicken, potatoes, and carrots. What can I cook?",chicken; potato; carrot
+P002,English,Can you suggest something using eggs and tomatoes?,egg; tomato
+P003,English,"I only have garlic, onion, and a little ginger.",garlic; onion; ginger
+P004,English,What recipe can I make with one cup of rice and some tuna?,rice; tuna
+P005,English,"I want to cook vegetables. I have cabbage, carrots, and green beans.",cabbage; carrot; green beans
+P006,English,"I have ground pork, soy sauce, and garlic.",ground pork; soy sauce; garlic
+P007,English,"What can I make with shrimp, coconut milk, and chili?",shrimp; coconut milk; chili
+P008,English,I have some leftover chicken and potatoes from yesterday.,chicken; potato
+P009,English,"Can I make something with eggplant, tomatoes, and onions?",eggplant; tomato; onion
+P010,English,"I have a can of sardines, two eggs, and some onions.",sardines; egg; onion
+P011,English,"Please recommend a recipe using fish, ginger, and spring onions.",fish; ginger; spring onion
+P012,English,"I have squash, string beans, and coconut milk in my kitchen.",squash; string beans; coconut milk
+P013,English,"What can I cook with beef, potatoes, carrots, and bell pepper?",beef; potato; carrot; bell pepper
+P014,English,"I have tofu, soy sauce, vinegar, and garlic.",tofu; soy sauce; vinegar; garlic
+P015,English,"I want something simple with noodles, cabbage, and eggs.",noodles; cabbage; egg
+P016,English,"I have half a kilo of pork, three tomatoes, and one onion.",pork; tomato; onion
+P017,English,"Can you suggest a dish with corn, carrots, and chicken?",corn; carrot; chicken
+P018,English,"I have mung beans, spinach, and dried fish.",mung beans; spinach; dried fish
+P019,English,"I want to use my bananas, flour, eggs, and milk.",banana; flour; egg; milk
+P020,English,"I have chicken, but I don't have garlic or onions. I do have ginger and soy sauce.",chicken; ginger; soy sauce
+P021,Filipino,"Anong puwedeng lutuin gamit ang manok, patatas, at carrots?",chicken; potato; carrot
+P022,Filipino,"May itlog ako, kamatis, at sibuyas.",egg; tomato; onion
+P023,Filipino,Gusto ko sanang magluto ng isda na may luya at bawang.,fish; ginger; garlic
+P024,Filipino,"May kalahating kilo ako ng baboy, toyo, at suka.",pork; soy sauce; vinegar
+P025,Filipino,"Ano kaya ang puwedeng gawin sa talong, kamatis, at itlog?",eggplant; tomato; egg
+P026,Filipino,"Meron akong kalabasa, sitaw, at gata.",squash; string beans; coconut milk
+P027,Filipino,"Puwede bang mag-suggest ka ng recipe gamit ang repolyo, carrots, at patatas?",cabbage; carrot; potato
+P028,Filipino,"May sardinas sa lata, dalawang itlog, at isang sibuyas dito.",sardines; egg; onion
+P029,Filipino,Gusto kong magluto ng giniling na baboy na may bawang at sibuyas.,ground pork; garlic; onion
+P030,Filipino,"May hipon ako, kalamansi, siling labuyo, at kamatis.",shrimp; calamansi; chili; tomato
+P031,Filipino,"Anong puwedeng gawin sa tokwa, toyo, at bawang?",tofu; soy sauce; garlic
+P032,Filipino,"May munggo, malunggay, at tinapa ako.",mung beans; moringa leaves; smoked fish
+P033,Filipino,"Gusto ko ng simpleng ulam gamit ang pechay, bawang, at sibuyas.",bok choy; garlic; onion
+P034,Filipino,"May mais, patatas, carrots, at manok pa ako.",corn; potato; carrot; chicken
+P035,Filipino,"Puwede bang gamitin ang saging, harina, itlog, at gatas para sa meryenda?",banana; flour; egg; milk
+P036,Filipino,"May noodles ako, repolyo, at dalawang pirasong itlog.",noodles; cabbage; egg
+P037,Filipino,Gusto kong magluto ng baka na may patatas at bell pepper.,beef; potato; bell pepper
+P038,Filipino,"May kangkong, kamatis, bawang, at bagoong ako.",water spinach; tomato; garlic; shrimp paste
+P039,Filipino,"Wala akong manok at baboy, pero may isda, luya, at kamatis ako.",fish; ginger; tomato
+P040,Filipino,"May isang tasa ng bigas, tuna, at sibuyas sa bahay.",rice; tuna; onion
+P041,Bisaya/Cebuano,"Unsay pwede lutuon gamit ang manok, patatas, ug carrots?",chicken; potato; carrot
+P042,Bisaya/Cebuano,"Naa koy itlog, kamatis, ug sibuyas.",egg; tomato; onion
+P043,Bisaya/Cebuano,Ganahan ko moluto og isda nga naay luy-a ug ahos.,fish; ginger; garlic
+P044,Bisaya/Cebuano,"Naa koy tunga sa kilo nga baboy, toyo, ug suka.",pork; soy sauce; vinegar
+P045,Bisaya/Cebuano,"Unsa may lutuon gamit ang talong, kamatis, ug itlog?",eggplant; tomato; egg
+P046,Bisaya/Cebuano,"Naa koy kalabasa, sitaw, ug gata diri sa balay.",squash; string beans; coconut milk
+P047,Bisaya/Cebuano,"Pwede ko nimo tagaan og recipe nga naay repolyo, carrots, ug patatas?",cabbage; carrot; potato
+P048,Bisaya/Cebuano,"Aduna koy sardinas, duha ka itlog, ug usa ka sibuyas.",sardines; egg; onion
+P049,Bisaya/Cebuano,Magluto unta kog giniling nga baboy nga naay ahos ug sibuyas.,ground pork; garlic; onion
+P050,Bisaya/Cebuano,"Naa koy hipon, calamansi, sili, ug kamatis.",shrimp; calamansi; chili; tomato
+P051,Bisaya/Cebuano,"Unsa akong mahimo gamit ang tokwa, toyo, ug ahos?",tofu; soy sauce; garlic
+P052,Bisaya/Cebuano,"Naa koy monggos, dahon sa malunggay, ug tinapa.",mung beans; moringa leaves; smoked fish
+P053,Bisaya/Cebuano,"Ganahan ko og utan nga naay pechay, ahos, ug sibuyas.",bok choy; garlic; onion
+P054,Bisaya/Cebuano,"Naa pa koy mais, patatas, carrots, ug manok.",corn; potato; carrot; chicken
+P055,Bisaya/Cebuano,"Pwede ba gamiton ang saging, harina, itlog, ug gatas para sa merienda?",banana; flour; egg; milk
+P056,Bisaya/Cebuano,"Naa koy noodles, repolyo, ug duha ka itlog.",noodles; cabbage; egg
+P057,Bisaya/Cebuano,Magluto kog baka nga naay patatas ug bell pepper.,beef; potato; bell pepper
+P058,Bisaya/Cebuano,"Naa koy kangkong, kamatis, ahos, ug bagoong.",water spinach; tomato; garlic; shrimp paste
+P059,Bisaya/Cebuano,"Wala koy manok ug baboy, pero naa koy isda, luy-a, ug kamatis.",fish; ginger; tomato
+P060,Bisaya/Cebuano,"Naa koy usa ka tasa nga bugas, tuna, ug sibuyas.",rice; tuna; onion
+P061,Mixed English-Filipino,"I have manok, patatas, and carrots. Any easy recipe?",chicken; potato; carrot
+P062,Mixed English-Filipino,May eggs and kamatis ako. What can I make for breakfast?,egg; tomato
+P063,Mixed English-Filipino,"Can you suggest something with baboy, bawang, and toyo?",pork; garlic; soy sauce
+P064,Mixed English-Filipino,"Gusto ko ng recipe using shrimp, gata, and siling labuyo.",shrimp; coconut milk; chili
+P065,Mixed English-Filipino,"I still have leftover kanin, tuna, and sibuyas.",cooked rice; tuna; onion
+P066,Mixed English-Filipino,"May talong, tomatoes, and itlog ako sa ref.",eggplant; tomato; egg
+P067,Mixed English-Filipino,"What can I cook with kalabasa, sitaw, and coconut milk?",squash; string beans; coconut milk
+P068,Mixed English-Filipino,"I want something healthy. May kangkong, tofu, and garlic ako.",water spinach; tofu; garlic
+P069,Mixed English-Filipino,"May one-half kilo na ground pork, carrots, and potatoes ako.",ground pork; carrot; potato
+P070,Mixed English-Filipino,"Can I make soup with isda, luya, kamatis, and pechay?",fish; ginger; tomato; bok choy
+P071,Mixed English-Filipino,"I have flour, saging, itlog, and milk for a snack.",flour; banana; egg; milk
+P072,Mixed English-Filipino,"May sardines, onions, and two pieces of eggs pa ako.",sardines; onion; egg
+P073,Mixed English-Filipino,"I don't have chicken or beef. May pork, repolyo, and carrots naman.",pork; cabbage; carrot
+P074,Mixed English-Filipino,"Anong recipe ang puwedeng gawin with monggo, malunggay, and dried fish?",mung beans; moringa leaves; dried fish
+P075,Mixed English-Filipino,"I have rice, mais, and chicken. Gusto ko sana ng one-pot meal.",rice; corn; chicken
+P076,Mixed English-Bisaya,"I have manok, patatas, and carrots. Unsa may pwede lutuon?",chicken; potato; carrot
+P077,Mixed English-Bisaya,Naa koy eggs and tomatoes. Can you suggest a quick breakfast?,egg; tomato
+P078,Mixed English-Bisaya,"What can I cook with baboy, ahos, and toyo?",pork; garlic; soy sauce
+P079,Mixed English-Bisaya,"Ganahan ko og recipe using hipon, gata, and sili.",shrimp; coconut milk; chili
+P080,Mixed English-Bisaya,"I still have leftover bugas, tuna, and sibuyas.",rice; tuna; onion
+P081,Mixed English-Bisaya,"Naa koy talong, tomatoes, ug eggs sa ref.",eggplant; tomato; egg
+P082,Mixed English-Bisaya,"Can I make something with kalabasa, sitaw, and coconut milk?",squash; string beans; coconut milk
+P083,Mixed English-Bisaya,"I want a healthy meal. Naa koy kangkong, tokwa, and ahos.",water spinach; tofu; garlic
+P084,Mixed English-Bisaya,"Naa koy half kilo nga ground pork, carrots, ug patatas.",ground pork; carrot; potato
+P085,Mixed English-Bisaya,"Can you suggest soup using isda, luy-a, kamatis, and pechay?",fish; ginger; tomato; bok choy
+P086,Mixed English-Bisaya,"I have harina, saging, itlog, and gatas for merienda.",flour; banana; egg; milk
+P087,Mixed English-Bisaya,"Naa pa koy sardinas, onions, and duha ka itlog.",sardines; onion; egg
+P088,Mixed English-Bisaya,"I don't have manok or baka. Naa koy baboy, repolyo, and carrots.",pork; cabbage; carrot
+P089,Mixed English-Bisaya,"Unsa akong mahimo with monggos, malunggay, and dried fish?",mung beans; moringa leaves; dried fish
+P090,Mixed English-Bisaya,"I have rice, mais, and manok. Ganahan ko og one-pot meal.",rice; corn; chicken
+P091,Ambiguous or challenging,"Naa koy sili, pero dili ko sure kung unsa nga klase. Naa pud koy ahos ug luy-a.",chili; garlic; ginger
+P092,Ambiguous or challenging,"Naa koy malunggay, kalabasa, ug sitaw. Unsay pwede lutuon?",moringa leaves; squash; string beans
+P093,Ambiguous or challenging,"I can use either chicken or fish, whichever works better, with tomatoes and onions.",chicken; fish; tomato; onion
+P094,Ambiguous or challenging,Pwede ba nako ilisan ang gata og evaporated milk? Naa koy kalabasa ug hipon.,coconut milk; evaporated milk; squash; shrimp
+P095,Ambiguous or challenging,"May isda ako para sa sabaw, saka luya at sibuyas.",fish; ginger; onion
+P096,Ambiguous or challenging,"Naa koy isda, gamay nga luy-a, duha ka kamatis, ug usa ka sibuyas. Ayaw lang butangi og sili.",fish; ginger; tomato; onion
+P097,Ambiguous or challenging,"I have 2 eggs, 1/4 kilo baboy, ahos, sibuyas, and toyo.",egg; pork; garlic; onion; soy sauce
+P098,Ambiguous or challenging,"Gusto ko magluto gamit ang pork, carrots, patatas, ug repolyo.",pork; carrot; potato; cabbage
+P099,Ambiguous or challenging,"I have kamatis, pulang sibuyas, and bawang. No garlic powder, just fresh bawang.",tomato; red onion; garlic
+P100,Ambiguous or challenging,"Wala koy itlog ug gatas. Naa koy harina, saging, ug gamay nga asukar.",flour; banana; sugar
