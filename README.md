@@ -62,31 +62,27 @@ This integration allows the system to process multilingual ingredient descriptio
 
 ## 4. Repository Structure
 
+The GitHub repository is organized as follows:
+
 ```text
 filipino-recipe-recommender/
 │
 ├── data/
 │   ├── DS170_recipes_100.csv
 │   ├── ingredient_dictionary.csv
-│   ├── parser_test_100.csv
-│   └── learned_noise_words.csv
+│   ├── learned_noise_words.csv
+│   └── parser_test_100.csv
 │
 ├── notebooks/
 │   └── KNN_+_nlp_parser_final.ipynb
 │
-├── src/
-│   ├── baseline.py
-│   ├── dictionary.py
-│   ├── evaluate.py
-│   ├── knn.py
-│   └── parser.py
-│
 ├── .gitignore
-├── main.py
 └── README.md
 ```
 
-The Google Colab notebook contains the main development, integration, demonstration, and evaluation workflow. The `data/` directory contains the datasets and supporting files used by the project. The `src/` directory organizes the Python implementation files.
+The `notebooks/` directory contains the main project implementation, including the NLP parser, manually implemented k-NN recommender, demonstrations, and evaluation procedures. The `data/` directory contains the recipe dataset, ingredient dictionary, parser test phrases, and learned-word records.
+
+The notebook is the primary executable implementation of the project. The system does not depend on separate Python modules in a `src/` directory.
 
 ## 5. Dataset
 
@@ -115,31 +111,38 @@ The core ingredient parsing, edit-distance correction, Jaccard similarity, cosin
 
 ## 7. How to Run the Project
 
-The primary implementation is available in the Google Colab notebook.
+The primary implementation is available in the Google Colab notebook:
+
+`notebooks/KNN_+_nlp_parser_final.ipynb`
 
 ### Requirements
 
 - A Google account
 - Internet access
 - Google Colab
-- The project notebook and required CSV files
+- The project repository ZIP file
 
 ### Setup Instructions
 
-1. Download or clone the project repository from GitHub.
-2. Open Google Colab.
-3. Upload `KNN_+_nlp_parser_final.ipynb` from the repository's `notebooks/` folder using **File → Upload notebook**.
-4. In Google Drive, create a folder named `DS170FinalProject`.
-5. Upload the following four files into that folder:
-   - `DS170_recipes_100.csv`
-   - `ingredient_dictionary.csv`
-   - `parser_test_100.csv`
-   - `learned_noise_words.csv`
-6. Open the notebook and run the cells in their intended order, beginning with the Google Drive setup and dataset-loading cells.
-7. Continue through the parser, recommendation, and evaluation sections.
-8. Run the final interactive recommender section to enter ingredients and view recipe recommendations.
+1. Download the project repository from GitHub as a ZIP file.
+2. Open Google Colab and upload the downloaded ZIP file to the Colab environment.
+3. Extract the ZIP file into `/content/`.
+4. Open or upload `KNN_+_nlp_parser_final.ipynb` from the repository's `notebooks/` folder.
+5. Confirm that the extracted project contains the four required CSV files inside its `data/` folder.
+6. Set the project and data directories in the notebook as follows:
 
-**Important:** The current notebook uses the Google Drive directory `/content/drive/MyDrive/DS170FinalProject`. The folder name and CSV filenames must match the paths specified in the notebook.
+```python
+import os
+
+PROJECT_DIR = "/content/filipino-recipe-recommender-main"
+DATA_DIR = os.path.join(PROJECT_DIR, "data")
+```
+
+7. Run the notebook cells in their intended order, beginning with project directory configuration and dataset loading.
+8. Continue through the parser, recommendation, and evaluation sections.
+9. Run the final interactive recommender section to enter ingredients and view recipe recommendations.
+
+**Important:** The notebook expects the extracted repository to be located at `/content/filipino-recipe-recommender-main`, with the datasets inside its `data/` directory. If the extracted folder has a different name or location, update `PROJECT_DIR` accordingly.
 
 ### Reproducing the Evaluation
 
@@ -149,7 +152,7 @@ The notebook includes separate evaluation procedures for the NLP parser and the 
 - The recommender evaluation generates 50 simulated ingredient queries from the recipe dataset using a fixed random seed of 42.
 - The recommender is evaluated using Jaccard and cosine similarity and compared with an exact-match baseline.
 
-For consistent results, use the same dataset files and the provided `learned_noise_words.csv` state. The parser's learning mechanism updates this file, so its contents can change after additional learning or demonstration runs. For a clean reproduction, restore the original supplied file before repeating the evaluation and follow the notebook's intended execution order.
+For consistent results, use the same dataset files and the original supplied `learned_noise_words.csv` state. The parser's learning mechanism updates this file, so its contents can change after additional learning or demonstration runs. For a clean reproduction, restore the original supplied file before repeating the evaluation and follow the notebook's intended execution order.
 
 ## 8. Evaluation and Results
 
